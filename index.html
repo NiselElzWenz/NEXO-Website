@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>NEXO — le navigateur qui garde tout pour vous</title>
+<meta name="claude:search" content="Site de présentation et de téléchargement de NEXO, un navigateur web léger pour Windows qui indexe localement les pages visitées et ne collecte aucune donnée. Contient les fonctionnalités, le guide d’installation et la page des mises à jour avec les nouveautés. Ressemble à un site de navigateur alternatif, thème sombre violet et cyan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--fg:#1a1b22;--mut:#62667c;--line:#e1e4ee;--a:#6a4cff;--b:#0ea5c6;--glow:rgba(106,76,255,.16);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101116;--card:#191a21;--fg:#e9eaf1;--mut:#9094a8;--line:#2a2c3a;--a:#7c5cff;--b:#22d3ee;--glow:rgba(124,92,255,.28)}}
+:root[data-theme="dark"]{--bg:#101116;--card:#191a21;--fg:#e9eaf1;--mut:#9094a8;--line:#2a2c3a;--a:#7c5cff;--b:#22d3ee;--glow:rgba(124,92,255,.28)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif}
+a{color:var(--a)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:22px;height:58px}
+.logo{font-weight:800;letter-spacing:.2em;font-size:19px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;margin-right:auto;text-decoration:none}
+nav a:not(.logo){color:var(--mut);text-decoration:none;font-size:14px}nav a:not(.logo):hover{color:var(--fg)}
+.btn{display:inline-block;padding:13px 26px;border-radius:30px;font-weight:600;text-decoration:none;color:#fff!important;background:linear-gradient(90deg,var(--a),var(--b));box-shadow:0 8px 28px var(--glow);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:none;color:var(--fg)!important;border:1px solid var(--line);box-shadow:none}
+.hero{text-align:center;padding:76px 0 40px;background:radial-gradient(800px 380px at 50% -40px,var(--glow),transparent 70%)}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:600px;margin:0 auto 28px;color:var(--mut);font-size:18px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.small{color:var(--mut);font-size:13px;margin-top:14px}
+.mock{max-width:760px;margin:46px auto 0;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 30px 80px var(--glow);overflow:hidden;text-align:left}
+.tabs{display:flex;gap:6px;padding:10px 12px 0;background:color-mix(in srgb,var(--bg) 70%,var(--line))}
+.tab{padding:7px 16px;border-radius:9px 9px 0 0;font-size:12px;color:var(--mut)}.tab.on{background:var(--card);color:var(--fg)}
+.bar{display:flex;gap:10px;align-items:center;padding:10px 14px}
+.url{flex:1;background:var(--bg);border-radius:20px;padding:7px 16px;font-size:13px;color:var(--mut);border:2px solid var(--a)}
+.chip{font-size:12px;background:var(--bg);padding:6px 12px;border-radius:16px}
+.sug{padding:6px 14px 16px;font-size:13px;display:grid;gap:4px}
+.sug div{padding:8px 12px;border-radius:8px}.sug div:first-child{background:var(--a);color:#fff}.sug small{opacity:.7}
+section{padding:68px 0}
+h2{font-size:32px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card i{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;font-style:normal;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b));margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--mut);font-size:14.5px}
+.steps{counter-reset:s;display:grid;gap:14px;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 66px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:18px;top:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}
+code{background:var(--bg);padding:2px 7px;border-radius:6px;font-size:13px;word-break:break-all}
+.upd{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;align-items:start}
+.ver{font-size:44px;font-weight:800;margin:0}.badge{display:inline-block;background:var(--a);color:#fff;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:600;vertical-align:middle}
+.card ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:14.5px}
+.copy{cursor:pointer}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="#top">NEXO</a><a href="#fonctions">Fonctionnalités</a><a href="#installer">Installer</a><a href="#maj">Mises à jour</a><a href="https://github.com/NiselElzWenz/NEXOv1.2" target="_blank" rel="noopener">GitHub ↗</a></div></nav>
+
+<header class="hero" id="top"><div class="w">
+<h1>Le navigateur qui se souvient de tout,<br><span>et ne dit rien à personne.</span></h1>
+<p class="lead">NEXO indexe chaque page que vous visitez sur votre propre ordinateur pour la retrouver en deux lettres. Rapide, léger, sans compte et sans collecte de données.</p>
+<div class="cta"><a class="btn" id="dl" href="https://github.com/NiselElzWenz/NEXOv1.2/releases/latest/download/NEXO-Setup.exe">Télécharger NEXO-Setup.exe <small style="font-weight:400;opacity:.85">· 134 Mo</small></a><a class="btn o" href="https://github.com/NiselElzWenz/NEXOv1.2" target="_blank" rel="noopener">Voir sur GitHub ↗</a></div>
+<p class="small">Version <b class="v">1.2.0</b> · Gratuit · Windows 10/11 · installateur .exe, sans Python (Linux et macOS via Python)</p>
+<div class="mock" aria-hidden="true">
+<div class="tabs"><span class="tab on">Recette de ratatouille</span><span class="tab">Nouvel onglet</span></div>
+<div class="bar"><span class="url">rata</span><span class="chip">NEXO Scout ▾</span></div>
+<div class="sug"><div>↺ Recette de ratatouille provençale <small>— cuisine.fr/ratatouille</small></div><div>≡ Les légumes du soleil <small>— blog.fr/legumes</small></div><div>≡ Tian et ratatouille, la différence <small>— magazine.fr/tian</small></div></div>
+</div></div></header>
+
+<section id="fonctions"><div class="w">
+<h2>Pensé pour aller vite, et pour vous protéger</h2><p class="sub">Un navigateur Chromium complet, avec une mémoire qui reste chez vous.</p>
+<div class="grid">
+<div class="card"><i>🧠</i><h3>Index local de vos pages</h3><p>Chaque page visitée est enregistrée sur votre PC. Retrouvez-la même si vous ne vous rappelez que d’un mot du contenu.</p></div>
+<div class="card"><i>⚡</i><h3>Rapide et économe</h3><p>Cache disque de 1 Go, préchargement DNS, et onglets inactifs mis en veille pour libérer la mémoire.</p></div>
+<div class="card"><i>🔒</i><h3>Aucune donnée collectée</h3><p>Pas de télémétrie, pas de compte, pas de publicité. Historique, index et cookies ne quittent jamais votre ordinateur.</p></div>
+<div class="card"><i>🔎</i><h3>Tous les moteurs, plus le vôtre</h3><p>DuckDuckGo, Google, Bing, Brave, Qwant, Ecosia… et NEXO Scout, le moteur intégré qui cherche aussi dans votre index.</p></div>
+<div class="card"><i>🎨</i><h3>Clair, sombre ou privé</h3><p>Le thème suit Windows. La fenêtre privée n’indexe et ne garde rien.</p></div>
+<div class="card"><i>⭐</i><h3>Favoris, onglets épinglés et groupes</h3><p>Importez vos favoris de Chrome, Edge, Brave ou Firefox en un clic. Épinglez vos onglets et rangez-les en groupes colorés repliables.</p></div>
+<div class="card"><i>⬇️</i><h3>Page de téléchargements</h3><p>Suivez la progression, mettez en pause, ouvrez le fichier ou son dossier. Rien n’est conservé en navigation privée.</p></div>
+<div class="card"><i>🔄</i><h3>Mises à jour intégrées</h3><p>Une nouvelle version ? Deux clics depuis le menu, sans tout réinstaller, avec retour automatique en cas de problème.</p></div>
+</div></div></section>
+
+<section id="installer" style="background:var(--card);border-block:1px solid var(--line)"><div class="w">
+<h2>Installer NEXO en 3 clics</h2><p class="sub">Aucun prérequis : tout est inclus.</p>
+<ol class="steps">
+<li><b>Téléchargez <a id="dl3" href="https://github.com/NiselElzWenz/NEXOv1.2/releases/latest/download/NEXO-Setup.exe">NEXO-Setup.exe</a>.</b> Windows peut afficher « application non reconnue » : cliquez sur « Informations complémentaires » puis « Exécuter quand même ».</li>
+<li><b>Double-cliquez sur NEXO-Setup.exe</b> et suivez l’assistant (aucun droit administrateur requis).</li>
+<li><b>Lancez NEXO</b> depuis le Bureau ou le menu Démarrer, puis importez vos favoris : <code>⋮ › Favoris › Importer</code>.</li>
+</ol>
+<p class="small">Linux, macOS ou installation sans .exe : téléchargez <a href="download/NEXO.zip">NEXO.zip</a> (Python 3.9+ requis) puis lancez <code>python3 install.py</code>. Code source et toutes les versions : <a href="https://github.com/NiselElzWenz/NEXOv1.2" target="_blank" rel="noopener">github.com/NiselElzWenz/NEXOv1.2</a>.</p>
+</div></section>
+
+<section id="maj"><div class="w">
+<h2>Mises à jour</h2><p class="sub">Dernière version disponible et comment l’installer.</p>
+<div class="upd">
+<div class="card"><span class="badge">Dernière version</span><p class="ver v">1.2.0</p>
+<p style="color:var(--mut);margin:0 0 10px" id="date">Version actuelle</p>
+<ul id="notes"><li>Importation des favoris Chrome, Edge, Brave et Firefox</li><li>Onglets épinglés et groupes colorés</li><li>Page des téléchargements</li><li>Installateur .exe</li></ul>
+<p style="margin:18px 0 0"><a class="btn" id="dl2" href="https://github.com/NiselElzWenz/NEXOv1.2/releases/latest/download/NEXO-Setup.exe">Télécharger NEXO-Setup.exe</a></p>
+<p class="small">Version Python (sans .exe) : <a href="download/NEXO-update.zip">NEXO-update.zip</a></p>
+<p class="small">Empreinte SHA-256 : <code id="sha">publiée avec chaque version</code></p></div>
+<div class="card"><h3>Comment mettre à jour</h3>
+<p style="margin-bottom:12px"><b>Manuellement :</b> téléchargez la dernière version, puis dans NEXO ouvrez <code>⋮ › Mises à jour › Mettre à jour depuis un fichier…</code>. Ou lancez simplement le nouveau <code>NEXO-Setup.exe</code> : il remplace l’ancienne version en gardant vos données.</p>
+<p><b>Automatiquement :</b> collez cette adresse dans <code>⋮ › Mises à jour › Adresse des mises à jour…</code> :</p>
+<p><code class="copy" id="manifest" title="Cliquer pour copier">…/version.json</code></p>
+<p class="small" style="margin:0">NEXO la consulte une fois par jour, sans envoyer aucune donnée personnelle. L’ancienne version est conservée si l’installation échoue.</p></div>
+</div></div></section>
+
+<footer><div class="w">NEXO — navigateur léger, local et respectueux. Vos données restent sur votre ordinateur.<br><a href="https://github.com/NiselElzWenz/NEXOv1.2" target="_blank" rel="noopener">Projet sur GitHub ↗</a></div></footer>
+
+<script>
+(function(){
+  var man=new URL("version.json",location.href).href;
+  var m=document.getElementById("manifest");
+  if(/^https?:/.test(man)) m.textContent=man;
+  m.onclick=function(){try{navigator.clipboard.writeText(m.textContent);m.textContent="Adresse copiée ✓";setTimeout(function(){m.textContent=man},1500)}catch(e){}};
+  fetch("version.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){
+    document.querySelectorAll(".v").forEach(function(e){e.textContent=j.version});
+    if(j.date) document.getElementById("date").textContent="Publiée le "+new Date(j.date).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+    if(j.sha256) document.getElementById("sha").textContent=j.sha256.slice(0,16)+"…";
+    if(j.setup_url){var u=new URL(j.setup_url,location.href).href;["dl","dl2","dl3"].forEach(function(id){var e=document.getElementById(id);if(e)e.href=u});document.getElementById("dl2").textContent="Télécharger NEXO-Setup.exe";document.getElementById("dl3").textContent="NEXO-Setup.exe"}
+    if(j.notes){var ul=document.getElementById("notes");ul.innerHTML="";j.notes.split(/\s*;\s*/).forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)})}
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
