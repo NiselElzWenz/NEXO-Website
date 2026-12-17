@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "url": "download/NEXO-update.zip",
+  "date": "2026-12-16",
+  "sha256": "f4c18f43d5fc987ab52de34ff77a1910cd804ff6b9f0abc0f263608d015eb879",
+  "notes": "Importation des favoris Chrome, Edge, Brave et Firefox; Onglets épinglés et groupes colorés; Page des téléchargements; Installateur .exe",
+  "setup_url": "https://github.com/NiselElzWenz/NEXOv1.2/releases/latest/download/NEXO-Setup.exe",
+  "setup_sha256": "b8122a903323cb1ba4d8a04f82e1e21c103cf5337193559822e06351ad9ff6f3"
+}
